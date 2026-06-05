@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655233102994",
+    "project_id": "stable-flow-f6870",
+    "storage_bucket": "stable-flow-f6870.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655233102994:android:a0fccc8e8a260548aea24b",
+        "android_client_info": {
+          "package_name": "com.example.stableflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD-bmfeBe8rSN0NmEw_untoFQX3V2o9KQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
